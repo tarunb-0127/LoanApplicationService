@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3486218C-BD80-4A54-94E2-A7011A335332}|LoanApplicationService.Tests\\LoanApplicationService.Tests.csproj|d:\\rix_2024\\l1\\msdemo\\loanapplicationservice\\loanapplicationservice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3486218C-BD80-4A54-94E2-A7011A335332}|LoanApplicationService.Tests\\LoanApplicationService.Tests.csproj|solutionrelative:loanapplicationservice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DD679D06-D684-4365-B0CD-7DEAFC0854E4}|LoanApplicationService\\LoanApplicationService.csproj|d:\\rix_2024\\l1\\msdemo\\loanapplicationservice\\loanapplicationservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DD679D06-D684-4365-B0CD-7DEAFC0854E4}|LoanApplicationService\\LoanApplicationService.csproj|solutionrelative:loanapplicationservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|d:\\rix_2024\\l1\\msdemo\\loanapplicationservice\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3486218C-BD80-4A54-94E2-A7011A335332}|LoanApplicationService.Tests\\LoanApplicationService.Tests.csproj|d:\\rix_2024\\l1\\msdemo\\loanapplicationservice\\loanapplicationservice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3486218C-BD80-4A54-94E2-A7011A335332}|LoanApplicationService.Tests\\LoanApplicationService.Tests.csproj|solutionrelative:loanapplicationservice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DD679D06-D684-4365-B0CD-7DEAFC0854E4}|LoanApplicationService\\LoanApplicationService.csproj|d:\\rix_2024\\l1\\msdemo\\loanapplicationservice\\loanapplicationservice\\data\\loanapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -50,37 +50,36 @@
       "DocumentGroups": [
         {
           "DockedWidth": 348,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "LoanApplicationService.Tests",
+              "Title": "LoanApplicationService.Tests.csproj",
               "DocumentMoniker": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService.Tests\\LoanApplicationService.Tests.csproj",
               "RelativeDocumentMoniker": "LoanApplicationService.Tests\\LoanApplicationService.Tests.csproj",
               "ToolTip": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService.Tests\\LoanApplicationService.Tests.csproj",
               "RelativeToolTip": "LoanApplicationService.Tests\\LoanApplicationService.Tests.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-26T09:48:02.934Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-26T09:48:02.934Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "UnitTest1.cs",
               "DocumentMoniker": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService.Tests\\UnitTest1.cs",
               "RelativeDocumentMoniker": "LoanApplicationService.Tests\\UnitTest1.cs",
               "ToolTip": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService.Tests\\UnitTest1.cs",
               "RelativeToolTip": "LoanApplicationService.Tests\\UnitTest1.cs",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAYwCsAAABGAAAAAAAAAA==",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwEIAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-26T09:43:49.826Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "docker-compose.yml",
               "DocumentMoniker": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\docker-compose.yml",
               "RelativeDocumentMoniker": "docker-compose.yml",
@@ -88,51 +87,11 @@
               "RelativeToolTip": "docker-compose.yml",
               "ViewState": "AgIAAAcAAAAAAAAAAAAQwBAAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2025-08-26T09:44:30.072Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-26T09:44:30.072Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "LoanApplicationDbContext.cs",
-              "DocumentMoniker": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Data\\LoanApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "LoanApplicationService\\Data\\LoanApplicationDbContext.cs",
-              "ToolTip": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Data\\LoanApplicationDbContext.cs",
-              "RelativeToolTip": "LoanApplicationService\\Data\\LoanApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-10T05:04:32.214Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "LoanApplication.cs",
-              "DocumentMoniker": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Models\\LoanApplication.cs",
-              "RelativeDocumentMoniker": "LoanApplicationService\\Models\\LoanApplication.cs",
-              "ToolTip": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Models\\LoanApplication.cs",
-              "RelativeToolTip": "LoanApplicationService\\Models\\LoanApplication.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-10T05:02:32.014Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "LoanApplicationsController.cs",
-              "DocumentMoniker": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Controller\\LoanApplicationsController.cs",
-              "RelativeDocumentMoniker": "LoanApplicationService\\Controller\\LoanApplicationsController.cs",
-              "ToolTip": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Controller\\LoanApplicationsController.cs",
-              "RelativeToolTip": "LoanApplicationService\\Controller\\LoanApplicationsController.cs",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAkwGwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-10T05:11:01.369Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Program.cs",
               "RelativeDocumentMoniker": "LoanApplicationService\\Program.cs",
@@ -145,16 +104,51 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoanApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Data\\LoanApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "LoanApplicationService\\Data\\LoanApplicationDbContext.cs",
+              "ToolTip": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Data\\LoanApplicationDbContext.cs",
+              "RelativeToolTip": "LoanApplicationService\\Data\\LoanApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T05:04:32.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoanApplication.cs",
+              "DocumentMoniker": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Models\\LoanApplication.cs",
+              "RelativeDocumentMoniker": "LoanApplicationService\\Models\\LoanApplication.cs",
+              "ToolTip": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Models\\LoanApplication.cs",
+              "RelativeToolTip": "LoanApplicationService\\Models\\LoanApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T05:02:32.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoanApplicationsController.cs",
+              "DocumentMoniker": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Controller\\LoanApplicationsController.cs",
+              "RelativeDocumentMoniker": "LoanApplicationService\\Controller\\LoanApplicationsController.cs",
+              "ToolTip": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\Controller\\LoanApplicationsController.cs",
+              "RelativeToolTip": "LoanApplicationService\\Controller\\LoanApplicationsController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAkwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T05:11:01.369Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "LoanApplicationService",
+              "Title": "LoanApplicationService.csproj",
               "DocumentMoniker": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\LoanApplicationService.csproj",
               "RelativeDocumentMoniker": "LoanApplicationService\\LoanApplicationService.csproj",
               "ToolTip": "D:\\RIX_2024\\L1\\MsDemo\\LoanApplicationService\\LoanApplicationService\\LoanApplicationService.csproj",
               "RelativeToolTip": "LoanApplicationService\\LoanApplicationService.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-26T09:44:01.755Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-26T09:44:01.755Z"
             },
             {
               "$type": "Document",
@@ -166,8 +160,7 @@
               "RelativeToolTip": "LoanApplicationService\\Dockerfile",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-08-26T09:40:17.829Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-26T09:40:17.829Z"
             },
             {
               "$type": "Document",
@@ -179,8 +172,17 @@
               "RelativeToolTip": "LoanApplicationService\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-07-10T05:10:04.599Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-10T05:10:04.599Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 348,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }
